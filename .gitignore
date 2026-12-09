@@ -1,0 +1,22 @@
+node_modules/
+.DS_Store
+*.log
+
+# --- Never commit: contains real patron names/emails -----------------------
+# Saved copies of the live LibCal checkout page (used to build test fixtures).
+libcal raw html/
+Raw HTML Boostrap 5/
+# Scanned/printed sheets from real checkouts.
+real printed samples/
+# Sheet-redesign mockup — its sample data is a real patron booking.
+Equipment Checkout Form.dc.html
+Equipment Checkout Sheet Redesign.pdf
+doc-page.js
+support.js
+
+# --- Generated, rebuildable ---------------------------------------------------
+# `npm run preview` output and print previews.
+libcal-checkout-printer/preview-sheet*.html
+libcal-checkout-printer/preview-sheet*.pdf
+# `npm run package` output (upload to the store; rebuild any time).
+libcal-checkout-printer/dist/*.zip

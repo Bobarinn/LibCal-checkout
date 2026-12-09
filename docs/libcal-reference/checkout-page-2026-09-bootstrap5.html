@@ -1,0 +1,1053 @@
+<!doctype html>
+<!--
+  LibCal equipment checkout page — SANITIZED REFERENCE COPY (safe to commit).
+  Source file: LibCal_ Equipment Booking Management.html
+  Created:     2026-12-09 by scripts/sanitize-libcal-page.js
+  LibCal CSS:  Bootstrap 5
+  Patron names, emails, booking IDs and booking line-item numbers are fake
+  (consistent within this file). Equipment ids, names and barcodes are real.
+  LibCal's navigation, scripts and stylesheets are removed; markup is otherwise
+  exactly as LibCal served it.
+-->
+<html>
+<head><meta charset="utf-8"><title>LibCal checkout — sanitized reference</title></head>
+<body>
+<!-- ===== Filter bar (wraps #s-lc-eq-co-form) ===== -->
+<nav class="navbar navbar-expand-md bg-body-tertiary border rounded-3 py-3 mb-3">
+    <div class="container-fluid">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#filter-collapse-default" aria-expanded="false">
+            <span class="visually-hidden">Toggle filters</span>
+            <span class="navbar-toggler-icon fs-6"></span>
+        </button>
+
+        <div class="navbar-collapse collapse" id="filter-collapse-default">
+            <form class="mx-auto p-2" id="s-lc-eq-co-form" autocomplete="off">
+                <div class="row row-cols-1 row-cols-md-auto align-items-center justify-content-center g-3">
+                                    
+<div class="nav-filter" id="gid_container">
+    <label for="gid">
+        Category            </label>
+
+    
+    <select id="gid" name="gid" class="form-select">
+                                                                                    
+                                            <option value="52460">
+                            AV Equipment
+                        </option>
+                                                                                                                    </select>
+
+    </div>
+
+                <div class="nav-filter">
+    <label for="showrange">
+        Show Bookings    </label>
+
+    <select class="form-select" name="showrange" id="showrange">
+        <option value="next4hours">
+            Start In Next 4 Hours (or before)        </option>
+
+        <option value="next48hours">
+            Start In Next 48 Hours (or before)        </option>
+
+        <option value="next5days">
+            Start In Next 5 Days (or before)        </option>
+
+        <option value="next7days">
+            Start In Next 7 Days (or before)        </option>
+
+        <option value="next10days">
+            Start In Next 10 Days (or before)        </option>
+
+        <option value="all">
+            All Future Bookings        </option>
+    </select>
+</div>
+
+                <div class="nav-filter">
+    <label for="search">
+        Search        
+
+
+<i tabindex="0" class="fa fa-info-circle fa-lg poptt" data-bs-toggle="popover" data-bs-placement="top" data-bs-container="body" data-bs-html="true" data-bs-trigger="hover focus" data-bs-content="    Search by barcode, name, email, or booking ID
+
+    " title=""></i>
+    </label>
+
+
+    <input type="text" class="form-control" name="q" id="q" autocomplete="off" style="width: 260px" placeholder="Search by barcode, name, email...">
+</div>
+
+                <div class="nav-filter">
+    <div class="form-check">
+        <input type="checkbox" class="form-check-input" id="s-lc-all-locations" name="s-lc-all-locations" value="1">
+        <label class="form-check-label" for="s-lc-all-locations">
+            Search All Locations        </label>
+    </div>
+</div>
+
+                <div class="col-auto" id="s-lc-search-go_container">
+    <button class="btn btn-primary" type="submit" id="s-lc-search-go">
+        Go
+    </button>
+</div>
+                            </div>
+            </form>
+        </div>
+    </div>
+</nav>
+
+<!-- ===== Checkout list (#borrower_cont) ===== -->
+<div id="borrower_cont" class="mt-2"><form name="s-lc-eq-coform" id="s-lc-eq-coform" method="post" autocomplete="off">
+    <input name="dyn" type="hidden" id="dyn" value="">
+
+                            <div class="vstack gap-2 mb-3" role="group">
+            <h2>
+                Alex Rivera -
+                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" title="Email Patron" class="s-lc-email-patron" data-email="alex_rivera@example.edu">
+                    alex_rivera@example.edu
+                </a>
+
+                <small>
+                    (1
+                                            Item                    )
+                </small>
+
+            
+            </h2>
+
+                                            
+            <div class="s-lc-eq-itemco-cont" role="listitem">
+                <div class="card shadow p-2" aria-label="Rode Wireless Pro">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="caption caption_name p-2" tabindex="0">
+                                <strong>
+                                    Pick up:                                </strong>
+                                2:00pm Wednesday, September 30, 2026
+                                <br>
+
+                                <strong>
+                                    Return:                                </strong>
+                                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" class="s-lc-booking-edit-date" title="Edit Booking Date/Time" data-id="9000001" data-bookid="b00c00000001">
+                                    2:00pm Wednesday, October 7, 2026
+                                </a>
+                                <br><br>
+
+                                <strong>
+                                    Booking ID:                                </strong>
+
+                                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" title="View/Edit Booking Details" class="s-lc-view-booking" data-bookid="b00c00000001">
+                                    b00c00000001
+                                </a>
+
+                                                                    <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" class="btn btn-default btn-sm s-lc-eq-copybooking" data-bookid="b00c00000001">
+                                        <i class="fa fa-copy" aria-hidden="true"></i>
+                                        <span class="visually-hidden icon-label">
+                                            Copy Booking Details to Create New Booking                                        </span>
+                                    </a>
+                                                                <br>
+
+                                
+                                <strong>
+                                    Location:                                </strong>
+                                Makerspace
+                                <br>
+
+                                <strong>
+                                    Category:                                </strong>
+                                AV Equipment
+                                <br>
+
+                                                            </div>
+                        </div>
+                        <div class="col-md-2">
+                                                            <img loading="lazy" src="Rode_Wireless_Pro.jpg" alt="" class="img-fluid">
+                                                    </div>
+                        <div class="col-md-3">
+                            <div id="item-info-9000001" class="p-2" tabindex="0">
+                                <h3>Rode Wireless Pro</h3>
+
+
+<p>
+            <strong>
+            Barcode:        </strong>
+        102120605<br>
+    
+            <strong>
+            Asset Number:        </strong>
+         Rode Wireless Pro 05<br>
+    
+            <strong>
+            Serial Number:        </strong>
+        JL0095410 (IJK)<br>
+    </p>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="vstack gap-2">
+                                                                    <button class="btn btn-default w-100 s-lc-swap-item" data-id="9000001">
+                                        <i class="fa fa-refresh" aria-hidden="true"></i>
+                                        Swap item                                    </button>
+                                
+                                                                <div class="alert alert-info">
+                                    <strong>
+                                        Check Out Procedure:                                    </strong>
+                                    Wireless Receiver, Wireless Transmitter 2x, Lav Mics 2x, USB-C to Lightning Cable, USB-C to USB-C Cable,&nbsp;USB-C to USB-C Superspeed Cable, 3.5mm Patch Cable, MagClip GO Magnet Clips 2x, Lens Cloth, Transmitter Furry Windshield 3x, Mic Furry Windshield
+                                </div>
+                                
+                                
+                                                                
+                                                                    <div class="d-flex bg-body-tertiary border rounded-3 align-items-center justify-content-center p-1" id="eid_231923_9000001">
+                                        <div class="form-check fs-6">
+                                            <input type="checkbox" class="form-check-input s-lc-eq-co-cb" id="swap_cb_9000001" data-orig="231923|9000001" name="eid_231923" value="231923|9000001|0">
+                                            <label class="form-check-label" for="swap_cb_9000001">
+                                                Mark item for checkout                                            </label>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+        </div>
+                            <div class="vstack gap-2 mb-3" role="group">
+            <h2>
+                Blair Chen -
+                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" title="Email Patron" class="s-lc-email-patron" data-email="blair_chen@example.edu">
+                    blair_chen@example.edu
+                </a>
+
+                <small>
+                    (1
+                                            Item                    )
+                </small>
+
+            
+            </h2>
+
+                                            
+            <div class="s-lc-eq-itemco-cont" role="listitem">
+                <div class="card shadow p-2" aria-label="Lumix G7">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="caption caption_name p-2" tabindex="0">
+                                <strong>
+                                    Pick up:                                </strong>
+                                2:00pm Thursday, October 1, 2026
+                                <br>
+
+                                <strong>
+                                    Return:                                </strong>
+                                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" class="s-lc-booking-edit-date" title="Edit Booking Date/Time" data-id="9000002" data-bookid="b00c00000002">
+                                    2:00pm Tuesday, October 6, 2026
+                                </a>
+                                <br><br>
+
+                                <strong>
+                                    Booking ID:                                </strong>
+
+                                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" title="View/Edit Booking Details" class="s-lc-view-booking" data-bookid="b00c00000002">
+                                    b00c00000002
+                                </a>
+
+                                                                    <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" class="btn btn-default btn-sm s-lc-eq-copybooking" data-bookid="b00c00000002">
+                                        <i class="fa fa-copy" aria-hidden="true"></i>
+                                        <span class="visually-hidden icon-label">
+                                            Copy Booking Details to Create New Booking                                        </span>
+                                    </a>
+                                                                <br>
+
+                                
+                                <strong>
+                                    Location:                                </strong>
+                                Makerspace
+                                <br>
+
+                                <strong>
+                                    Category:                                </strong>
+                                AV Equipment
+                                <br>
+
+                                                            </div>
+                        </div>
+                        <div class="col-md-2">
+                                                            <img loading="lazy" src="LUMIX_G7_CLEAN.png" alt="" class="img-fluid">
+                                                    </div>
+                        <div class="col-md-3">
+                            <div id="item-info-9000002" class="p-2" tabindex="0">
+                                <h3>Lumix G7</h3>
+
+
+<p>
+            <strong>
+            Barcode:        </strong>
+        103110201<br>
+    
+            <strong>
+            Asset Number:        </strong>
+         Lumix G7 01<br>
+    
+            <strong>
+            Serial Number:        </strong>
+        WE2EF001388<br>
+    </p>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="vstack gap-2">
+                                                                    <button class="btn btn-default w-100 s-lc-swap-item" data-id="9000002">
+                                        <i class="fa fa-refresh" aria-hidden="true"></i>
+                                        Swap item                                    </button>
+                                
+                                                                <div class="alert alert-info">
+                                    <strong>
+                                        Check Out Procedure:                                    </strong>
+                                    Camera Body, Body Cap, 14-42mm Lens, 45-150mm Lens, Front Lens Cap 2x, Rear Lens Cap 2x, Lens Hood 2x, Battery 2x, Charging Dock, Charger Cable, USB Connection Cable, USB Wall Charger, Shoulder Strap, Hot Shoe Cover, 64GB SD Card
+                                </div>
+                                
+                                
+                                                                
+                                                                    <div class="d-flex bg-body-tertiary border rounded-3 align-items-center justify-content-center p-1" id="eid_231144_9000002">
+                                        <div class="form-check fs-6">
+                                            <input type="checkbox" class="form-check-input s-lc-eq-co-cb" id="swap_cb_9000002" data-orig="231144|9000002" name="eid_231144" value="231144|9000002|0">
+                                            <label class="form-check-label" for="swap_cb_9000002">
+                                                Mark item for checkout                                            </label>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+        </div>
+                            <div class="vstack gap-2 mb-3" role="group">
+            <h2>
+                Casey Okafor -
+                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" title="Email Patron" class="s-lc-email-patron" data-email="casey_okafor@example.edu">
+                    casey_okafor@example.edu
+                </a>
+
+                <small>
+                    (2
+                                            Items                    )
+                </small>
+
+            
+            </h2>
+
+                                            
+            <div class="s-lc-eq-itemco-cont" role="listitem">
+                <div class="card shadow p-2" aria-label="Magnus TR-13 Tripod">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="caption caption_name p-2" tabindex="0">
+                                <strong>
+                                    Pick up:                                </strong>
+                                6:00pm Thursday, October 1, 2026
+                                <br>
+
+                                <strong>
+                                    Return:                                </strong>
+                                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" class="s-lc-booking-edit-date" title="Edit Booking Date/Time" data-id="9000003" data-bookid="b00c00000003">
+                                    6:00pm Monday, October 5, 2026
+                                </a>
+                                <br><br>
+
+                                <strong>
+                                    Booking ID:                                </strong>
+
+                                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" title="View/Edit Booking Details" class="s-lc-view-booking" data-bookid="b00c00000003">
+                                    b00c00000003
+                                </a>
+
+                                                                    <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" class="btn btn-default btn-sm s-lc-eq-copybooking" data-bookid="b00c00000003">
+                                        <i class="fa fa-copy" aria-hidden="true"></i>
+                                        <span class="visually-hidden icon-label">
+                                            Copy Booking Details to Create New Booking                                        </span>
+                                    </a>
+                                                                <br>
+
+                                
+                                <strong>
+                                    Location:                                </strong>
+                                Makerspace
+                                <br>
+
+                                <strong>
+                                    Category:                                </strong>
+                                AV Equipment
+                                <br>
+
+                                                            </div>
+                        </div>
+                        <div class="col-md-2">
+                                                            <img loading="lazy" src="TR-13_CLEAN.png" alt="" class="img-fluid">
+                                                    </div>
+                        <div class="col-md-3">
+                            <div id="item-info-9000003" class="p-2" tabindex="0">
+                                <h3>Magnus TR-13 Tripod</h3>
+
+
+<p>
+            <strong>
+            Barcode:        </strong>
+        101200101<br>
+    
+            <strong>
+            Asset Number:        </strong>
+        Magnus TR-13 Tripod 01<br>
+    
+    </p>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="vstack gap-2">
+                                                                    <button class="btn btn-default w-100 s-lc-swap-item" data-id="9000003">
+                                        <i class="fa fa-refresh" aria-hidden="true"></i>
+                                        Swap item                                    </button>
+                                
+                                                                <div class="alert alert-info">
+                                    <strong>
+                                        Check Out Procedure:                                    </strong>
+                                    Tripod, Mount Plate
+                                </div>
+                                
+                                
+                                                                                                    <div class="alert alert-warning" id="already_co_warn_9000003">
+                                        <i class="fa fa-exclamation-triangle" aria-hidden="true"></i>
+                                        <strong>
+                                            Note:                                        </strong>
+                                        This item is currently checked out!                                    </div>
+                                
+                                                                    <div class="d-flex bg-body-tertiary border rounded-3 align-items-center justify-content-center p-1" id="eid_231180_9000003" style="display:none;">
+                                        <div class="form-check fs-6">
+                                            <input type="checkbox" class="form-check-input s-lc-eq-co-cb" id="swap_cb_9000003" data-orig="231180|9000003" name="eid_231180" value="231180|9000003|0">
+                                            <label class="form-check-label" for="swap_cb_9000003">
+                                                Mark item for checkout                                            </label>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                                            
+            <div class="s-lc-eq-itemco-cont" role="listitem">
+                <div class="card shadow p-2" aria-label="MV88 Mobile Audio Kit">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="caption caption_name p-2" tabindex="0">
+                                <strong>
+                                    Pick up:                                </strong>
+                                6:00pm Thursday, October 1, 2026
+                                <br>
+
+                                <strong>
+                                    Return:                                </strong>
+                                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" class="s-lc-booking-edit-date" title="Edit Booking Date/Time" data-id="9000004" data-bookid="b00c00000003">
+                                    6:00pm Monday, October 5, 2026
+                                </a>
+                                <br><br>
+
+                                <strong>
+                                    Booking ID:                                </strong>
+
+                                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" title="View/Edit Booking Details" class="s-lc-view-booking" data-bookid="b00c00000003">
+                                    b00c00000003
+                                </a>
+
+                                                                    <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" class="btn btn-default btn-sm s-lc-eq-copybooking" data-bookid="b00c00000003">
+                                        <i class="fa fa-copy" aria-hidden="true"></i>
+                                        <span class="visually-hidden icon-label">
+                                            Copy Booking Details to Create New Booking                                        </span>
+                                    </a>
+                                                                <br>
+
+                                
+                                <strong>
+                                    Location:                                </strong>
+                                Makerspace
+                                <br>
+
+                                <strong>
+                                    Category:                                </strong>
+                                AV Equipment
+                                <br>
+
+                                                            </div>
+                        </div>
+                        <div class="col-md-2">
+                                                            <img loading="lazy" src="MV88_CLEAN.png" alt="" class="img-fluid">
+                                                    </div>
+                        <div class="col-md-3">
+                            <div id="item-info-9000004" class="p-2" tabindex="0">
+                                <h3>MV88 Mobile Audio Kit</h3>
+
+
+<p>
+            <strong>
+            Barcode:        </strong>
+        102160101<br>
+    
+            <strong>
+            Asset Number:        </strong>
+        MV88 Mobile Audio Kit 01<br>
+    
+    </p>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="vstack gap-2">
+                                                                    <button class="btn btn-default w-100 s-lc-swap-item" data-id="9000004">
+                                        <i class="fa fa-refresh" aria-hidden="true"></i>
+                                        Swap item                                    </button>
+                                
+                                                                <div class="alert alert-info">
+                                    <strong>
+                                        Check Out Procedure:                                    </strong>
+                                    Manfrotto PIXI Tripod, Mic, Mic Clip, Phone Clamp, Lightning Cable, USB-C Cable
+                                </div>
+                                
+                                
+                                                                
+                                                                    <div class="d-flex bg-body-tertiary border rounded-3 align-items-center justify-content-center p-1" id="eid_231149_9000004">
+                                        <div class="form-check fs-6">
+                                            <input type="checkbox" class="form-check-input s-lc-eq-co-cb" id="swap_cb_9000004" data-orig="231149|9000004" name="eid_231149" value="231149|9000004|0">
+                                            <label class="form-check-label" for="swap_cb_9000004">
+                                                Mark item for checkout                                            </label>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+        </div>
+                            <div class="vstack gap-2 mb-3" role="group">
+            <h2>
+                Devon Novak -
+                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" title="Email Patron" class="s-lc-email-patron" data-email="devon_novak@example.edu">
+                    devon_novak@example.edu
+                </a>
+
+                <small>
+                    (2
+                                            Items                    )
+                </small>
+
+            
+            </h2>
+
+                                            
+            <div class="s-lc-eq-itemco-cont" role="listitem">
+                <div class="card shadow p-2" aria-label="Ring Light Kit">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="caption caption_name p-2" tabindex="0">
+                                <strong>
+                                    Pick up:                                </strong>
+                                2:00pm Friday, October 2, 2026
+                                <br>
+
+                                <strong>
+                                    Return:                                </strong>
+                                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" class="s-lc-booking-edit-date" title="Edit Booking Date/Time" data-id="9000005" data-bookid="b00c00000004">
+                                    2:00pm Monday, October 5, 2026
+                                </a>
+                                <br><br>
+
+                                <strong>
+                                    Booking ID:                                </strong>
+
+                                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" title="View/Edit Booking Details" class="s-lc-view-booking" data-bookid="b00c00000004">
+                                    b00c00000004
+                                </a>
+
+                                                                    <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" class="btn btn-default btn-sm s-lc-eq-copybooking" data-bookid="b00c00000004">
+                                        <i class="fa fa-copy" aria-hidden="true"></i>
+                                        <span class="visually-hidden icon-label">
+                                            Copy Booking Details to Create New Booking                                        </span>
+                                    </a>
+                                                                <br>
+
+                                
+                                <strong>
+                                    Location:                                </strong>
+                                Makerspace
+                                <br>
+
+                                <strong>
+                                    Category:                                </strong>
+                                AV Equipment
+                                <br>
+
+                                                            </div>
+                        </div>
+                        <div class="col-md-2">
+                                                            <img loading="lazy" src="GVM_Ring_Light_Kit.jpg" alt="" class="img-fluid">
+                                                    </div>
+                        <div class="col-md-3">
+                            <div id="item-info-9000005" class="p-2" tabindex="0">
+                                <h3>Ring Light Kit</h3>
+
+
+<p>
+            <strong>
+            Barcode:        </strong>
+        101050203<br>
+    
+            <strong>
+            Asset Number:        </strong>
+        Ring Light Kit 03<br>
+    
+    </p>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="vstack gap-2">
+                                                                    <button class="btn btn-default w-100 s-lc-swap-item" data-id="9000005">
+                                        <i class="fa fa-refresh" aria-hidden="true"></i>
+                                        Swap item                                    </button>
+                                
+                                                                <div class="alert alert-info">
+                                    <strong>
+                                        Check Out Procedure:                                    </strong>
+                                    Ring Light, Stand, Phone Holder, Hot Shoe Screw, AC Power Adapter
+                                </div>
+                                
+                                
+                                                                
+                                                                    <div class="d-flex bg-body-tertiary border rounded-3 align-items-center justify-content-center p-1" id="eid_231893_9000005">
+                                        <div class="form-check fs-6">
+                                            <input type="checkbox" class="form-check-input s-lc-eq-co-cb" id="swap_cb_9000005" data-orig="231893|9000005" name="eid_231893" value="231893|9000005|0">
+                                            <label class="form-check-label" for="swap_cb_9000005">
+                                                Mark item for checkout                                            </label>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                                            
+            <div class="s-lc-eq-itemco-cont" role="listitem">
+                <div class="card shadow p-2" aria-label="Backdrop - Green / Blue">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="caption caption_name p-2" tabindex="0">
+                                <strong>
+                                    Pick up:                                </strong>
+                                2:00pm Friday, October 2, 2026
+                                <br>
+
+                                <strong>
+                                    Return:                                </strong>
+                                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" class="s-lc-booking-edit-date" title="Edit Booking Date/Time" data-id="9000006" data-bookid="b00c00000004">
+                                    2:00pm Monday, October 5, 2026
+                                </a>
+                                <br><br>
+
+                                <strong>
+                                    Booking ID:                                </strong>
+
+                                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" title="View/Edit Booking Details" class="s-lc-view-booking" data-bookid="b00c00000004">
+                                    b00c00000004
+                                </a>
+
+                                                                    <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" class="btn btn-default btn-sm s-lc-eq-copybooking" data-bookid="b00c00000004">
+                                        <i class="fa fa-copy" aria-hidden="true"></i>
+                                        <span class="visually-hidden icon-label">
+                                            Copy Booking Details to Create New Booking                                        </span>
+                                    </a>
+                                                                <br>
+
+                                
+                                <strong>
+                                    Location:                                </strong>
+                                Makerspace
+                                <br>
+
+                                <strong>
+                                    Category:                                </strong>
+                                AV Equipment
+                                <br>
+
+                                                            </div>
+                        </div>
+                        <div class="col-md-2">
+                                                            <img loading="lazy" src="Blue_Green_Backdrop.png" alt="" class="img-fluid">
+                                                    </div>
+                        <div class="col-md-3">
+                            <div id="item-info-9000006" class="p-2" tabindex="0">
+                                <h3>Backdrop - Green / Blue</h3>
+
+
+<p>
+            <strong>
+            Barcode:        </strong>
+        101060201<br>
+    
+            <strong>
+            Asset Number:        </strong>
+        Backdrop - Green / Blue 01<br>
+    
+    </p>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="vstack gap-2">
+                                                                    <button class="btn btn-default w-100 s-lc-swap-item" data-id="9000006">
+                                        <i class="fa fa-refresh" aria-hidden="true"></i>
+                                        Swap item                                    </button>
+                                
+                                                                <div class="alert alert-info">
+                                    <strong>
+                                        Check Out Procedure:                                    </strong>
+                                    5x7 Green/Blue Backdrop, Case, Stand, Backdrop Clamp
+                                </div>
+                                
+                                
+                                                                
+                                                                    <div class="d-flex bg-body-tertiary border rounded-3 align-items-center justify-content-center p-1" id="eid_231175_9000006">
+                                        <div class="form-check fs-6">
+                                            <input type="checkbox" class="form-check-input s-lc-eq-co-cb" id="swap_cb_9000006" data-orig="231175|9000006" name="eid_231175" value="231175|9000006|0">
+                                            <label class="form-check-label" for="swap_cb_9000006">
+                                                Mark item for checkout                                            </label>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+        </div>
+                            <div class="vstack gap-2 mb-3" role="group">
+            <h2>
+                Emery Patel -
+                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" title="Email Patron" class="s-lc-email-patron" data-email="emery_patel@example.edu">
+                    emery_patel@example.edu
+                </a>
+
+                <small>
+                    (1
+                                            Item                    )
+                </small>
+
+            
+            </h2>
+
+                                            
+            <div class="s-lc-eq-itemco-cont" role="listitem">
+                <div class="card shadow p-2" aria-label="Lumix G7">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="caption caption_name p-2" tabindex="0">
+                                <strong>
+                                    Pick up:                                </strong>
+                                2:00pm Friday, October 2, 2026
+                                <br>
+
+                                <strong>
+                                    Return:                                </strong>
+                                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" class="s-lc-booking-edit-date" title="Edit Booking Date/Time" data-id="9000007" data-bookid="b00c00000005">
+                                    2:00pm Monday, October 5, 2026
+                                </a>
+                                <br><br>
+
+                                <strong>
+                                    Booking ID:                                </strong>
+
+                                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" title="View/Edit Booking Details" class="s-lc-view-booking" data-bookid="b00c00000005">
+                                    b00c00000005
+                                </a>
+
+                                                                    <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" class="btn btn-default btn-sm s-lc-eq-copybooking" data-bookid="b00c00000005">
+                                        <i class="fa fa-copy" aria-hidden="true"></i>
+                                        <span class="visually-hidden icon-label">
+                                            Copy Booking Details to Create New Booking                                        </span>
+                                    </a>
+                                                                <br>
+
+                                
+                                <strong>
+                                    Location:                                </strong>
+                                Makerspace
+                                <br>
+
+                                <strong>
+                                    Category:                                </strong>
+                                AV Equipment
+                                <br>
+
+                                                            </div>
+                        </div>
+                        <div class="col-md-2">
+                                                            <img loading="lazy" src="LUMIX_G7_CLEAN.png" alt="" class="img-fluid">
+                                                    </div>
+                        <div class="col-md-3">
+                            <div id="item-info-9000007" class="p-2" tabindex="0">
+                                <h3>Lumix G7</h3>
+
+
+<p>
+            <strong>
+            Barcode:        </strong>
+        103110203<br>
+    
+            <strong>
+            Asset Number:        </strong>
+         Lumix G7 03<br>
+    
+            <strong>
+            Serial Number:        </strong>
+        WE2EF001387<br>
+    </p>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="vstack gap-2">
+                                                                    <button class="btn btn-default w-100 s-lc-swap-item" data-id="9000007">
+                                        <i class="fa fa-refresh" aria-hidden="true"></i>
+                                        Swap item                                    </button>
+                                
+                                                                <div class="alert alert-info">
+                                    <strong>
+                                        Check Out Procedure:                                    </strong>
+                                    Camera Body, Body Cap, 14-42mm Lens, 45-150mm Lens, Front Lens Cap 2x, Rear Lens Cap 2x, Lens Hood 2x, Battery 2x, Charging Dock, Charger Cable, USB Connection Cable, USB Wall Charger, Shoulder Strap, Hot Shoe Cover, 64GB SD Card
+                                </div>
+                                
+                                
+                                                                
+                                                                    <div class="d-flex bg-body-tertiary border rounded-3 align-items-center justify-content-center p-1" id="eid_231800_9000007">
+                                        <div class="form-check fs-6">
+                                            <input type="checkbox" class="form-check-input s-lc-eq-co-cb" id="swap_cb_9000007" data-orig="231800|9000007" name="eid_231800" value="231800|9000007|0">
+                                            <label class="form-check-label" for="swap_cb_9000007">
+                                                Mark item for checkout                                            </label>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+        </div>
+                            <div class="vstack gap-2 mb-3" role="group">
+            <h2>
+                Finley Larsen -
+                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" title="Email Patron" class="s-lc-email-patron" data-email="finley_larsen@example.edu">
+                    finley_larsen@example.edu
+                </a>
+
+                <small>
+                    (2
+                                            Items                    )
+                </small>
+
+            
+            </h2>
+
+                                            
+            <div class="s-lc-eq-itemco-cont" role="listitem">
+                <div class="card shadow p-2" aria-label="Magnus TR-13 Tripod">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="caption caption_name p-2" tabindex="0">
+                                <strong>
+                                    Pick up:                                </strong>
+                                6:00pm Friday, October 2, 2026
+                                <br>
+
+                                <strong>
+                                    Return:                                </strong>
+                                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" class="s-lc-booking-edit-date" title="Edit Booking Date/Time" data-id="9000008" data-bookid="b00c00000006">
+                                    6:00pm Friday, October 9, 2026
+                                </a>
+                                <br><br>
+
+                                <strong>
+                                    Booking ID:                                </strong>
+
+                                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" title="View/Edit Booking Details" class="s-lc-view-booking" data-bookid="b00c00000006">
+                                    b00c00000006
+                                </a>
+
+                                                                    <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" class="btn btn-default btn-sm s-lc-eq-copybooking" data-bookid="b00c00000006">
+                                        <i class="fa fa-copy" aria-hidden="true"></i>
+                                        <span class="visually-hidden icon-label">
+                                            Copy Booking Details to Create New Booking                                        </span>
+                                    </a>
+                                                                <br>
+
+                                
+                                <strong>
+                                    Location:                                </strong>
+                                Makerspace
+                                <br>
+
+                                <strong>
+                                    Category:                                </strong>
+                                AV Equipment
+                                <br>
+
+                                                            </div>
+                        </div>
+                        <div class="col-md-2">
+                                                            <img loading="lazy" src="TR-13_CLEAN.png" alt="" class="img-fluid">
+                                                    </div>
+                        <div class="col-md-3">
+                            <div id="item-info-9000008" class="p-2" tabindex="0">
+                                <h3>Magnus TR-13 Tripod</h3>
+
+
+<p>
+            <strong>
+            Barcode:        </strong>
+        101200102<br>
+    
+            <strong>
+            Asset Number:        </strong>
+        Magnus TR-13 Tripod 02<br>
+    
+    </p>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="vstack gap-2">
+                                                                    <button class="btn btn-default w-100 s-lc-swap-item" data-id="9000008">
+                                        <i class="fa fa-refresh" aria-hidden="true"></i>
+                                        Swap item                                    </button>
+                                
+                                                                <div class="alert alert-info">
+                                    <strong>
+                                        Check Out Procedure:                                    </strong>
+                                    Tripod, Mount Plate
+                                </div>
+                                
+                                
+                                                                
+                                                                    <div class="d-flex bg-body-tertiary border rounded-3 align-items-center justify-content-center p-1" id="eid_231881_9000008">
+                                        <div class="form-check fs-6">
+                                            <input type="checkbox" class="form-check-input s-lc-eq-co-cb" id="swap_cb_9000008" data-orig="231881|9000008" name="eid_231881" value="231881|9000008|0">
+                                            <label class="form-check-label" for="swap_cb_9000008">
+                                                Mark item for checkout                                            </label>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                                            
+            <div class="s-lc-eq-itemco-cont" role="listitem">
+                <div class="card shadow p-2" aria-label="Zoom H5">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="caption caption_name p-2" tabindex="0">
+                                <strong>
+                                    Pick up:                                </strong>
+                                6:00pm Friday, October 2, 2026
+                                <br>
+
+                                <strong>
+                                    Return:                                </strong>
+                                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" class="s-lc-booking-edit-date" title="Edit Booking Date/Time" data-id="9000009" data-bookid="b00c00000006">
+                                    6:00pm Friday, October 9, 2026
+                                </a>
+                                <br><br>
+
+                                <strong>
+                                    Booking ID:                                </strong>
+
+                                <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" title="View/Edit Booking Details" class="s-lc-view-booking" data-bookid="b00c00000006">
+                                    b00c00000006
+                                </a>
+
+                                                                    <a href="https://libcal.baylor.edu/admin/equipment/checkout?lid=22441#" class="btn btn-default btn-sm s-lc-eq-copybooking" data-bookid="b00c00000006">
+                                        <i class="fa fa-copy" aria-hidden="true"></i>
+                                        <span class="visually-hidden icon-label">
+                                            Copy Booking Details to Create New Booking                                        </span>
+                                    </a>
+                                                                <br>
+
+                                
+                                <strong>
+                                    Location:                                </strong>
+                                Makerspace
+                                <br>
+
+                                <strong>
+                                    Category:                                </strong>
+                                AV Equipment
+                                <br>
+
+                                                            </div>
+                        </div>
+                        <div class="col-md-2">
+                                                            <img loading="lazy" src="Zoom_H5.png" alt="" class="img-fluid">
+                                                    </div>
+                        <div class="col-md-3">
+                            <div id="item-info-9000009" class="p-2" tabindex="0">
+                                <h3>Zoom H5</h3>
+
+
+<p>
+            <strong>
+            Barcode:        </strong>
+        102180201<br>
+    
+            <strong>
+            Asset Number:        </strong>
+        Zoom H5 01<br>
+    
+            <strong>
+            Serial Number:        </strong>
+        170874<br>
+    </p>
+                            </div>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="vstack gap-2">
+                                                                    <button class="btn btn-default w-100 s-lc-swap-item" data-id="9000009">
+                                        <i class="fa fa-refresh" aria-hidden="true"></i>
+                                        Swap item                                    </button>
+                                
+                                                                <div class="alert alert-info">
+                                    <strong>
+                                        Check Out Procedure:                                    </strong>
+                                    Zoom H5, Batteries 2x, Foam Windscreen, USB Cable, 32GB SD Card
+                                </div>
+                                
+                                
+                                                                
+                                                                    <div class="d-flex bg-body-tertiary border rounded-3 align-items-center justify-content-center p-1" id="eid_231163_9000009">
+                                        <div class="form-check fs-6">
+                                            <input type="checkbox" class="form-check-input s-lc-eq-co-cb" id="swap_cb_9000009" data-orig="231163|9000009" name="eid_231163" value="231163|9000009|0">
+                                            <label class="form-check-label" for="swap_cb_9000009">
+                                                Mark item for checkout                                            </label>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+        </div>
+    
+    
+    <div class="form-actions">
+        <button class="btn btn-primary" type="button" id="s-lc-eq-cosubbtn" disabled="">
+            Check Out / Pick Up Selected Items        </button>
+
+        <button class="btn btn-default float-end" type="button" id="s-lc-eq-cocabtn">
+            Select/Deselect All        </button>
+    </div>
+</form>
+</div>
+</body>
+</html>

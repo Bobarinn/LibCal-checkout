@@ -1,0 +1,721 @@
+/* Injected into the LibCal checkout page. Scoped to ELC classes. */
+
+#elc-print-sheet-btn,
+#elc-print-sheet-btn-top {
+  margin-left: 0;
+}
+
+.elc-print-notice {
+  margin-top: 10px;
+}
+
+.elc-group-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  background: #f4f7f5;
+  border: 1px solid #d3dbd6;
+  border-radius: 10px;
+}
+
+.elc-tool-cluster {
+  display: flex;
+  gap: 6px;
+}
+
+.elc-tool-btn,
+.elc-tool-btn-primary {
+  appearance: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 12px;
+  cursor: pointer;
+  line-height: 1.2;
+}
+
+.elc-tool-btn {
+  background: #fff;
+  border: 1px solid #c5d0ca;
+  color: #1b1b1b;
+}
+
+.elc-tool-btn:hover {
+  border-color: #154734;
+  color: #154734;
+}
+
+.elc-tool-btn-primary {
+  background: #154734;
+  border: 1px solid #154734;
+  color: #fff;
+}
+
+.elc-tool-btn-primary:hover {
+  background: #0e2f22;
+}
+
+.elc-tool-hint {
+  font-size: 12px;
+  color: #5c6b63;
+  margin-left: auto;
+}
+
+/* .elc-group is added by accordion.js; LibCal's own wrapper class changes with Bootstrap
+   versions (BS3 .s-lc-check-in-out-row, BS5 .vstack.gap-2.mb-3), so never style it directly.
+   !important beats BS5 utility classes, which are themselves !important. */
+.elc-group {
+  display: block !important;
+  gap: 0 !important;
+  border: 1px solid #d3dbd6;
+  border-radius: 10px;
+  margin: 0 0 10px !important;
+  background: #fff;
+  overflow: hidden;
+  box-shadow: none;
+  transition: border-color 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+
+.elc-group:hover {
+  border-color: #b7c4bd;
+}
+
+.elc-group.elc-selected {
+  border-color: #154734;
+  background: #f7fbf8;
+  box-shadow: inset 3px 0 0 #ffb81c;
+}
+
+.elc-group-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  cursor: pointer;
+  user-select: none;
+  background: transparent;
+}
+
+.elc-group-header:hover {
+  background: #fafcfb;
+}
+
+.elc-select {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  cursor: pointer;
+}
+
+.elc-select-cb {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: #154734;
+  cursor: pointer;
+}
+
+.elc-h2-src {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  border: 0 !important;
+  font-size: 1px !important;
+}
+
+.elc-identity {
+  flex: 1 1 180px;
+  min-width: 0;
+}
+
+.elc-name {
+  font-size: 15px;
+  font-weight: 650;
+  color: #1b1b1b;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+.elc-email {
+  font-size: 12px;
+  color: #5c6b63;
+  margin-top: 2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.elc-header-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex: 1 1 220px;
+}
+
+.elc-count-badge {
+  display: inline-block;
+  background: #eef3f0;
+  color: #154734;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.elc-selected .elc-count-badge {
+  background: #154734;
+  color: #fff;
+}
+
+.elc-when {
+  font-size: 12px;
+  color: #5c6b63;
+  white-space: nowrap;
+}
+
+.elc-warn-badge {
+  display: inline-block;
+  background: #fff3d6;
+  color: #5a4a20;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.elc-warn-badge[hidden] {
+  display: none;
+}
+
+.elc-expand {
+  flex: 0 0 auto;
+  width: 32px;
+  height: 32px;
+  border: 1px solid #d3dbd6;
+  background: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  color: #154734;
+}
+
+.elc-expand:hover {
+  border-color: #154734;
+  background: #f4f7f5;
+}
+
+.elc-chevron {
+  width: 7px;
+  height: 7px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform 0.15s ease;
+  margin-top: -3px;
+}
+
+.elc-collapsed .elc-chevron {
+  transform: rotate(-45deg);
+  margin-top: 2px;
+}
+
+.elc-collapsed > .elc-group-body {
+  display: none;
+}
+
+.elc-group-body {
+  padding: 0 12px 10px;
+  border-top: 1px solid #e7ede9;
+}
+
+.elc-booking-strip {
+  font-size: 12px;
+  color: #5c6b63;
+  padding: 8px 2px 6px 42px;
+}
+
+.elc-item {
+  display: grid;
+  grid-template-columns: 52px minmax(140px, 1.2fr) minmax(0, 1fr) auto;
+  grid-template-areas:
+    "media details meta actions"
+    "parts parts parts parts"
+    "note note note note"
+    "cap cap cap cap";
+  gap: 2px 14px;
+  align-items: center;
+  margin-top: 6px;
+  padding: 8px 10px;
+  border: 1px solid #e7ede9;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.elc-item .elc-item-thumb,
+.elc-item .elc-item-row,
+.elc-item .elc-actions-inner {
+  display: contents !important;
+}
+
+.elc-item .elc-item-media,
+.elc-item .elc-item-details,
+.elc-item .elc-caption-col,
+.elc-item .elc-item-actions {
+  float: none !important;
+  width: auto !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  position: static !important;
+}
+
+.elc-item-media { grid-area: media; }
+.elc-item-details { grid-area: details; }
+.elc-item-actions { grid-area: actions; }
+.elc-id-meta { grid-area: meta; }
+.elc-parts { grid-area: parts; }
+.elc-caption-col { grid-area: cap; }
+.elc-item-note { grid-area: note; }
+
+.elc-shared-meta .elc-caption-col {
+  display: none !important;
+}
+
+.elc-item-media img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #e7ede9;
+  background: #f4f7f5;
+  display: block;
+}
+
+/* Inner wrappers carry BS5 padding utilities (p-2); flatten them inside the compact card. */
+.elc-item .elc-item-details > div,
+.elc-item .elc-caption-col > div {
+  padding: 0 !important;
+}
+
+.elc-item-details h3 {
+  margin: 0 !important;
+  font-size: 15px !important;
+  font-weight: 650 !important;
+  line-height: 1.2 !important;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.elc-unit-wrap {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  vertical-align: middle;
+}
+
+span.elc-unit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 26px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: #154734;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+select.elc-unit {
+  appearance: none;
+  -webkit-appearance: none;
+  display: inline-flex;
+  align-items: center;
+  min-width: 46px;
+  height: 24px;
+  margin: 0;
+  padding: 0 20px 0 8px;
+  border: 0;
+  border-radius: 999px;
+  background-color: #154734;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'><path fill='white' d='M1 1l4 4 4-4'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 7px center;
+  background-size: 10px 6px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+  line-height: 24px;
+  cursor: pointer;
+}
+
+select.elc-unit:hover {
+  background-color: #0e2f22;
+}
+
+select.elc-unit:focus {
+  outline: 2px solid #ffb81c;
+  outline-offset: 1px;
+}
+
+select.elc-unit:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.elc-unit-msg {
+  font-size: 10px;
+  font-weight: 650;
+  line-height: 1.2;
+  color: #8a1f1f;
+  max-width: 140px;
+}
+
+.elc-unit-err select.elc-unit {
+  background-color: #6b1d1d;
+}
+
+.elc-unit-ok select.elc-unit {
+  box-shadow: inset 0 0 0 1px #ffb81c;
+}
+
+.elc-parts-n {
+  appearance: none;
+  border: 0;
+  background: #eef3f0;
+  color: #154734;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  cursor: pointer;
+  line-height: 1.3;
+}
+
+.elc-parts-n:hover,
+.elc-item.elc-show-parts .elc-parts-n {
+  background: #154734;
+  color: #fff;
+}
+
+.elc-id-meta-src {
+  display: none !important;
+}
+
+.elc-id-meta {
+  font-size: 12px;
+  color: #5c6b63;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.elc-procedure-src,
+.elc-note-src {
+  display: none !important;
+}
+
+.elc-parts {
+  display: none;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding-top: 6px;
+}
+
+.elc-item.elc-show-parts .elc-parts {
+  display: flex;
+}
+
+.elc-part {
+  display: inline-block;
+  font-size: 11px;
+  color: #33443c;
+  background: #f4f7f5;
+  border: 1px solid #d3dbd6;
+  border-radius: 999px;
+  padding: 2px 8px;
+  line-height: 1.3;
+}
+
+.elc-item-actions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.elc-item-actions .s-lc-swap-item {
+  width: auto !important;
+  display: inline-flex !important;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  padding: 4px 8px !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  color: #5c6b63 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.elc-item-actions .s-lc-swap-item:hover {
+  color: #154734 !important;
+  background: #f4f7f5 !important;
+}
+
+.elc-item-actions .checkbox {
+  margin: 0 !important;
+}
+
+.elc-item-actions label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 !important;
+  font-size: 12px;
+  font-weight: 600;
+  color: #154734;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.elc-item-actions input.s-lc-eq-co-cb {
+  width: 16px;
+  height: 16px;
+  margin: 0 !important;
+  float: none !important;
+  flex: 0 0 auto;
+  accent-color: #154734;
+}
+
+.elc-item-actions input.s-lc-eq-co-cb:checked {
+  background-color: #154734 !important;
+  border-color: #154734 !important;
+}
+
+/* Checkbox box (#eid_<eid>_<itemId>): BS5 draws it as a grey bordered pill. */
+.elc-item .elc-cb-wrap {
+  align-items: center;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+}
+
+/* LibCal hides the box (inline display:none) for items already checked out, but BS5's
+   own d-flex !important overrides that. Honour LibCal's intent. */
+.elc-item .elc-cb-wrap[style*="display:none"],
+.elc-item .elc-cb-wrap[style*="display: none"] {
+  display: none !important;
+}
+
+.elc-item .elc-cb-wrap > div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 !important;
+  padding: 0 !important;
+  min-height: 0 !important;
+}
+
+.elc-item-note {
+  font-size: 12px;
+  font-weight: 650;
+  color: #5a4a20;
+  background: #fff8e7;
+  border: 1px solid #ead9a8;
+  border-radius: 6px;
+  padding: 4px 8px;
+}
+
+.elc-mixed-meta .elc-caption-col {
+  font-size: 12px;
+  color: #5c6b63;
+  padding-top: 4px !important;
+  border-top: 1px dashed #e7ede9;
+}
+
+.elc-mixed-meta .elc-caption-col .caption_name br {
+  display: none;
+}
+
+.elc-mixed-meta .elc-caption-col .caption_name {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+}
+
+.elc-intro {
+  max-width: 72ch;
+  font-size: 13px !important;
+  line-height: 1.45 !important;
+  color: #5c6b63 !important;
+}
+
+#s-lc-eq-coform .form-actions #elc-print-sheet-btn {
+  margin-left: 8px;
+}
+
+.elc-markup-banner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 12px;
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #5a4a20;
+  background: #fff8e7;
+  border: 1px solid #ead9a8;
+  border-radius: 8px;
+}
+
+.elc-markup-banner-msg {
+  flex: 1 1 auto;
+}
+
+.elc-markup-banner-close {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 18px;
+  line-height: 1;
+  padding: 0 4px;
+  cursor: pointer;
+}
+
+html.elc-silent-swap #dialog,
+html.elc-silent-swap .modal-backdrop {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+.elc-swap-native {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  pointer-events: none !important;
+}
+
+.elc-swap-help {
+  display: none !important;
+}
+
+.elc-swap-ui {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: end;
+  margin-top: 4px;
+}
+
+.elc-swap-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  font-weight: 600;
+  color: #154734;
+}
+
+.elc-swap-field > span {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #5c6b63;
+}
+
+.elc-swap-model,
+.elc-swap-unit {
+  height: 36px;
+  border: 1px solid #c5d0ca;
+  border-radius: 8px;
+  background: #fff;
+  color: #1b1b1b;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 0 12px;
+}
+
+.elc-swap-unit {
+  min-width: 72px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: #154734;
+}
+
+.elc-swap-model:focus,
+.elc-swap-unit:focus {
+  outline: 2px solid #ffb81c;
+  outline-offset: 1px;
+  border-color: #154734;
+}
+
+#dialog #modalbtn {
+  background: #154734;
+  border-color: #154734;
+}
+
+#dialog #modalbtn:disabled {
+  opacity: 0.45;
+}
+
+@media (max-width: 900px) {
+  .elc-tool-hint {
+    margin-left: 0;
+    width: 100%;
+  }
+  .elc-when {
+    white-space: normal;
+  }
+  .elc-item {
+    grid-template-columns: 48px minmax(0, 1fr);
+    grid-template-areas:
+      "media details"
+      "meta meta"
+      "actions actions"
+      "parts parts"
+      "note note"
+      "cap cap";
+  }
+  .elc-id-meta {
+    white-space: normal;
+  }
+  .elc-item-actions {
+    justify-content: flex-start;
+  }
+  .elc-booking-strip {
+    padding-left: 2px;
+  }
+}

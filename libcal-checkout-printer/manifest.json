@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "LibCal Checkout",
+  "version": "0.4.10",
+  "description": "Collapsible patron groups, same-model unit swap, and printable equipment checkout sheets on the LibCal checkout page.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["https://libcal.baylor.edu/admin/equipment/checkout*"],
+      "js": [
+        "src/extract.js",
+        "src/sheet.js",
+        "src/equipment-catalog.js",
+        "src/swap.js",
+        "src/accordion.js",
+        "src/content.js"
+      ],
+      "css": ["src/button.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "libcal-checkout-printer",
+  "version": "0.4.10",
+  "private": true,
+  "description": "Chrome extension: printable checkout sheets + collapsible patron groups on LibCal.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "package": "node scripts/package.js",
+    "catalog": "node scripts/build-catalog.js",
+    "preview": "node tests/write-preview.js",
+    "sanitize-page": "node scripts/sanitize-libcal-page.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.3"
+  }
+}

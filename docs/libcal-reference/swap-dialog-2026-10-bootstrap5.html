@@ -1,0 +1,141 @@
+<!doctype html>
+<!--
+  LibCal "Swap Item" dialog (Bootstrap 5 page, captured Oct 2026) — REFERENCE COPY.
+  This is the inside of #dialog (div.modal.fade.show > .modal-dialog), which LibCal
+  loads by AJAX when staff click a card's "Swap item" button; it is not in the
+  saved page files. Copied from DevTools (Copy outerHTML) with the dialog open.
+
+  Edits for the reference copy:
+  - Removed what the LibCal Checkout extension adds (class elc-swap-help on the
+    help <p>, class elc-swap-native on the picker, the div.elc-swap-ui with our
+    Equipment/Unit dropdowns, data-elc-submit-guard on the form).
+  - #replacementItemId had 119–120 options; kept a representative sample. Every
+    option reads "<Model name> (BC <barcode>)" with value = equipment id (eid).
+  - The bootstrap-multiselect menu repeats every option as a radio button; kept
+    the first few to show the structure.
+  No patron data appears in this dialog.
+
+  What the extension relies on (stable hooks): #s-lc-modal-form, #bookingId,
+  #currentItemId, #replacementItemId and its "(BC nnnnnnnnn)" option text,
+  #modalbtn (submit), #modalbtnc (cancel). LibCal wraps the <select> in
+  span.multiselect-native-select (BS5) — under Bootstrap 3 it was a
+  bootstrap-select picker; the extension hides "whatever wraps the select
+  directly under .modal-body", not a plugin class.
+-->
+<html>
+<head><meta charset="utf-8"><title>LibCal swap dialog — reference</title></head>
+<body>
+<div id="dialog" class="modal fade show">
+<div class="modal-dialog s-lc-modal-medium"><div class="modal-content s-lc-admin-modal-content">        <form class="" id="s-lc-modal-form" method="post" action="" autocomplete="off">
+
+<div class="modal-header">
+
+    <h2 class="modal-title" id="myModalLabel">
+        Swap Item
+
+    </h2>
+    <button type="button" class="btn-close s-lc-do-not-print" data-bs-dismiss="modal" aria-label="Close"></button>
+</div>
+
+<div class="modal-body">
+        <p>
+                    If the item listed in this reservation hasn't been returned or can't be found, you can swap it for another available item by selecting a new item here.            You can search for items to swap by barcode or description.            </p>
+
+    <input type="hidden" id="bookingId" name="bookingId" value="9000004">
+
+    <input type="hidden" id="currentItemId" name="currentItemId" value="231149">
+
+
+            <span class="multiselect-native-select"><select id="replacementItemId" name="replacementItemId" class="form-select" required="required" data-live-search="true" title="        -- Select Item to Swap --    " tabindex="-1">
+                            <option value="231174" data-multiselectid="multiselect_xl2yokhkv8_0_0">
+                    Backdrop - Black / White (BC 101060101)
+                </option>
+                            <option value="231745" data-multiselectid="multiselect_xl2yokhkv8_0_1">
+                    Backdrop - Black / White (BC 101060102)
+                </option>
+                            <option value="231148" data-multiselectid="multiselect_xl2yokhkv8_0_4">
+                    Boom Mic Kit (BC 102120101)
+                </option>
+                            <option value="231802" data-multiselectid="multiselect_xl2yokhkv8_0_50">
+                    Lumix G7 (BC 103110205)
+                </option>
+                            <option value="231804" data-multiselectid="multiselect_xl2yokhkv8_0_51">
+                    Lumix G7 (BC 103110206)
+                </option>
+                            <option value="231882" data-multiselectid="multiselect_xl2yokhkv8_0_66">
+                    Magnus TR-13 Tripod (BC 101200103)
+                </option>
+                            <option value="231883" data-multiselectid="multiselect_xl2yokhkv8_0_67">
+                    Magnus TR-13 Tripod (BC 101200104)
+                </option>
+                            <option value="231902" data-multiselectid="multiselect_xl2yokhkv8_0_73">
+                    MV88 Mobile Audio Kit (BC 102160102)
+                </option>
+                            <option value="231903" data-multiselectid="multiselect_xl2yokhkv8_0_74">
+                    MV88 Mobile Audio Kit (BC 102160103)
+                </option>
+                            <option value="231941" data-multiselectid="multiselect_xl2yokhkv8_0_114">
+                    Zoom H5 (BC 102180202)
+                </option>
+                            <option value="231164" data-multiselectid="multiselect_xl2yokhkv8_0_118">
+                    Zoom H5 + Mid-Side Capsule Mic (BC 102180203)
+                </option>
+                    </select><div class="btn-group" style="width: 100%;"><button type="button" class="multiselect form-select dropdown-toggle inherit text-start" data-bs-toggle="dropdown" title="
+                    MV88 Mobile Audio Kit (BC 102160102)
+                " style="width: 100%;" aria-expanded="false"><span class="multiselect-selected-text">
+                    MV88 Mobile Audio Kit (BC 102160102)
+                </span></button><div class="multiselect-container dropdown-menu" style="max-height: 400px; overflow: hidden auto;"><div class="multiselect-filter d-flex align-items-center"><i class="fa fa-search"></i><input type="search" class="multiselect-search form-control" placeholder="Search"></div><button type="button" class="multiselect-option dropdown-item" title="
+                    Backdrop - Black / White (BC 101060101)
+                "><span class="form-check"><input class="form-check-input" type="radio" value="231174" id="multiselect_xl2yokhkv8_0_0"><label class="form-check-label" for="multiselect_xl2yokhkv8_0_0">
+                    Backdrop - Black / White (BC 101060101)
+                </label></span></button><button type="button" class="multiselect-option dropdown-item active" title="
+                    MV88 Mobile Audio Kit (BC 102160102)
+                "><span class="form-check"><input class="form-check-input" type="radio" value="231902" id="multiselect_xl2yokhkv8_0_73"><label class="form-check-label" for="multiselect_xl2yokhkv8_0_73">
+                    MV88 Mobile Audio Kit (BC 102160102)
+                </label></span></button><!-- …one button per option… --></div></div></span>
+    </div>
+
+<div class="modal-footer justify-content-start">
+
+        <div class="float-start">
+        <button type="submit" class="btn btn-primary me-1 s-lc-do-not-print" id="modalbtn">
+            Swap Item        </button>
+    </div>
+
+    <button type="button" id="modalbtnc" class="btn btn-default s-lc-do-not-print" data-bs-dismiss="modal">
+                    Cancel            </button>
+</div>
+
+    </form>
+
+<!-- LibCal's inline script, shipped inside the dialog (kept for reference; it does not run here):
+
+    function enableSwapButton() {
+        var selectedItemId = jQuery('#replacementItemId').val();
+        jQuery("#modalbtn").prop('disabled', selectedItemId == 0);
+    }
+
+    function processSwapItem() {
+        return saveGenericModalForm(
+            '#s-lc-modal-form',
+            '/admin/equipment/swap-item',
+            function() {
+                closeDialog();
+                successAlert();
+                refetchData();
+            }
+        );
+    }
+
+    springyCommon.onModalLoaded(function () {
+        accessibleIcons();
+
+        jQuery('#replacementItemId').springySelect();
+        jQuery('#replacementItemId').change(enableSwapButton);
+        jQuery('#s-lc-modal-form').on('submit', processSwapItem);
+    });
+-->
+</div></div>
+</div>
+</body>
+</html>
